@@ -1,6 +1,6 @@
 {
   "name": "@ostro/config",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Config module for OstroJS",
   "main": "repository.js",
   "types": ".typed/repository.d.ts",
@@ -23,8 +23,7 @@
   },
   "dependencies": {
     "@ostro/support": "^2.0.0",
-    "lodash.get": "^4.4.2",
-    "lodash.set": "^4.3.2"
+    "lodash.get": "^4.4.2"
   },
   "engines": {
     "node": ">=18.0.0"
