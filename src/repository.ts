@@ -1,7 +1,7 @@
 import type { IConfigRepository } from '@ostro/contracts/config/repository';
 
 import ObjectGet from 'lodash.get';
-import ObjectSet from 'lodash.set';
+import ObjectSet from './set';
 import { Macroable } from '@ostro/support/macro';
 
 const kConfig: unique symbol = Symbol('config');
